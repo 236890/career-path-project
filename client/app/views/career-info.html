@@ -1,0 +1,27 @@
+<div class="container mt-5">
+  <div class="card p-4">
+    <h2>{{info.title}}</h2>
+    <p><strong>Description:</strong> {{info.description}}</p>
+    
+    <p><strong>Skills Required:</strong></p>
+    <ul>
+      <li ng-repeat="skill in info.skills">{{skill}}</li>
+    </ul>
+    
+    <p><strong>Preparation Tips:</strong></p>
+    <ul>
+      <li ng-repeat="prep in info.preparation">{{prep}}</li>
+    </ul>
+    
+    <p><strong>Expected Salary:</strong> {{info.salary}}</p>
+    
+    <p><strong>Resources:</strong></p>
+    <ul>
+      <li ng-repeat="link in info.resources">
+        <a href="{{link.url}}" target="_blank">{{link.name}}</a>
+      </li>
+    </ul>
+    
+    <a href="#!/dashboard" class="btn btn-secondary mt-3">← Back to Dashboard</a>
+  </div>
+</div>

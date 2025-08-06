@@ -1,0 +1,20 @@
+<div class="container mt-5 text-center">
+  <h2>Your Recommended Career Path:</h2>
+  
+  <div class="alert alert-info mt-4" ng-if="career === 'govt'">
+    <h4>🏛️ Government Jobs</h4>
+    <p>Stable, structured roles in public service. Exams: UPSC, SSC, Banking.</p>
+  </div>
+
+  <div class="alert alert-success mt-4" ng-if="career === 'private'">
+    <h4>💼 Private Sector</h4>
+    <p>Dynamic, tech-driven, high-growth roles. Focus: Skills & Interviews.</p>
+  </div>
+
+  <div class="alert alert-warning mt-4" ng-if="career === 'business'">
+    <h4>🚀 Business / Entrepreneurship</h4>
+    <p>Startups, freelancing, or content creation. Focus: Creativity & Risk.</p>
+  </div>
+
+  <a class="btn btn-outline-primary mt-3" ng-href="#!/career-info/{{career}}">Learn More</a>
+</div>
